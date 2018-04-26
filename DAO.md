@@ -1,0 +1,2 @@
+DAO
+decentralized autonomous organization
